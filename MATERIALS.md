@@ -54,6 +54,7 @@ All under `images/`. Real Tom photos from his Samsung Galaxy Note 20 Ultra (EXIF
 | `images/hero-home.jpg` | The Chef hero | Crusted hand-formed food close-up |
 | `images/hero-contact.jpg` | Contact hero | Bruschetta plate |
 | `images/hero-services.jpg` | unused (chicken thighs over veg) | Available for swap |
+| `images/og-share.jpg` | Link-preview image (`og:image`, `twitter:image` in `index.html`), 1200×630 | Roasted vegetable platter with grilled bread, cropped from `act-2-photos/roasted-vegetable-platter-grilled-bread-20240716_184647.jpg` |
 | `images/about-{family,kitchen,team}.jpg` | unused | Available for future about-page expansion |
 | `images/menu-*.jpg` (11 files) | unused | Tied to the deleted MENU_ITEMS lineup. Real photos, but the dishes (Croquettes Classic/Herb/Spicy/Truffle, Mac Cheese, Collard Greens, Cornbread, Sweet Potato, Citrus Slaw, Dipping Trio, Dessert Bites) aren't currently surfaced. |
 
