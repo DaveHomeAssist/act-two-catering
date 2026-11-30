@@ -59,7 +59,7 @@ All under `images/`. Real Tom photos from his Samsung Galaxy Note 20 Ultra (EXIF
 
 ### Raw photo pool
 
-`act-2-photos/` — 30 timestamped raw shots (filename pattern `act-two-catering-product-pictures-YYYYMMDD_HHMMSS.jpg`), ~91MB total at 3-4 MB each. Use as source for future hero swaps; resize to 1920×800 ~190KB before committing into `images/` (overwrite the same filename so the IMAGE-GUIDE convention holds).
+`act-2-photos/` — 30 timestamped raw shots, named by subject (filename pattern `<subject-description>-YYYYMMDD_HHMMSS.jpg`, e.g. `spaghetti-carbonara-20240827_181832.jpg`; the original camera timestamp is kept as the suffix), ~91MB total at 3-4 MB each. Use as source for future hero swaps; resize to 1920×800 ~190KB before committing into `images/` (overwrite the same filename so the IMAGE-GUIDE convention holds).
 
 ## Backend (Phase 2, deferred)
 
